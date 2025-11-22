@@ -1,0 +1,279 @@
+/* =============== BASE =============== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0e0e0e;
+  color: #ffffff;
+  line-height: 1.6;
+}
+
+.wrap {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* =============== HEADER =============== */
+.header {
+  background: #101010;
+  border-bottom: 1px solid #1f1f1f;
+  padding: 12px 0;
+}
+
+.header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.logo {
+  width: 52px;
+  height: 52px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.brand-text .club {
+  color: #b1b1b1;
+  font-size: 0.85rem;
+}
+
+.brand-text h1 {
+  margin: 3px 0 0;
+  font-size: 1.25rem;
+  color: #1fa35a;
+}
+
+/* NAV */
+.nav a {
+  color: #d1d1d1;
+  text-decoration: none;
+  margin-left: 16px;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.nav a:hover {
+  color: #1fa35a;
+}
+
+/* BUTTONS */
+.btn {
+  padding: 8px 16px;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.btn.small {
+  padding: 6px 12px;
+  font-size: 0.85rem;
+}
+
+.btn.primary {
+  background: #1fa35a;
+  color: #001;
+}
+
+.btn.primary:hover {
+  background: #25c067;
+}
+
+.btn.ghost {
+  border: 1px solid #444;
+  color: #fff;
+  background: transparent;
+}
+
+.btn.ghost:hover {
+  background: #1fa35a22;
+}
+
+/* =============== HERO =============== */
+.hero {
+  display: flex;
+  gap: 40px;
+  padding: 60px 0;
+  align-items: center;
+}
+
+.hero-left {
+  flex: 1;
+}
+
+.hero-left h2 {
+  font-size: 2.2rem;
+  margin-top: 0;
+}
+
+.lead {
+  color: #bbbbbb;
+  margin-bottom: 18px;
+  max-width: 90%;
+}
+
+.meta {
+  list-style: none;
+  padding: 0;
+  color: #cfcfcf;
+  margin: 16px 0;
+}
+
+.meta li {
+  margin-bottom: 5px;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+/* HERO IMAGE AREA */
+.hero-right {
+  width: 360px;
+}
+
+.poster {
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid #222;
+  background: #111;
+  padding: 4px;
+}
+
+.poster-caption {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  color: #b5b5b5;
+  line-height: 1.5;
+}
+
+/* =============== SECTIONS =============== */
+.section {
+  padding: 50px 0;
+}
+
+.card {
+  background: #161616;
+  padding: 22px;
+  border-radius: 10px;
+  border: 1px solid #242424;
+  margin-bottom: 20px;
+}
+
+/* =============== TOPICS =============== */
+.topics-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-top: 22px;
+}
+
+.card-mini {
+  background: #1a1a1a;
+  padding: 16px;
+  border-radius: 8px;
+  border: 1px solid #2a2a2a;
+  transition: 0.2s ease;
+}
+
+.card-mini:hover {
+  background: #1c1c1c;
+}
+
+.card-mini h5 {
+  margin-top: 0;
+  margin-bottom: 8px;
+  color: #1fa35a;
+}
+
+/* =============== SPEAKER BLOCK =============== */
+.speaker-block {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.speaker-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 8px;
+  object-fit: cover;
+  border: 1px solid #222;
+}
+
+/* =============== REGISTER SECTION =============== */
+.register-section {
+  background: #111;
+  padding: 50px 0;
+}
+
+.register-card {
+  background: #141414;
+  border: 1px solid #222;
+  padding: 28px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.register-actions {
+  margin-top: 16px;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+/* =============== FOOTER =============== */
+.site-footer {
+  margin-top: 40px;
+  border-top: 1px solid #222;
+  padding: 20px;
+  text-align: center;
+  color: #a5a5a5;
+}
+
+/* =============== REVEAL ANIMATION =============== */
+.reveal {
+  opacity: 0;
+  transform: translateY(10px);
+  transition: 0.4s ease;
+}
+
+.reveal.revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* =============== RESPONSIVE =============== */
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-right {
+    width: 90%;
+    margin: auto;
+  }
+
+  .topics-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .nav {
+    display: none;
+  }
+}
